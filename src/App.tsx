@@ -1,11 +1,11 @@
 import './App.css'
-import { Button } from './components/ui/button'
+import QRCodeGenerator from './components/QRCodeGenerator'
 
 function App() {
   return (
     <div className='flex justify-center items-center h-screen flex-col'>
-      <div className='text-2xl font-bold bg-amber-50'>Hello world</div>
-      <Button className='mt-4'>Click me</Button>
+      <div className='text-2xl font-bold bg-amber-50 mb-4'>QRCode generator</div>
+      <QRCodeGenerator />
     </div>
   )
 }
